@@ -185,10 +185,10 @@ The final model improves accuracy by about **0.25 percentage points** and F1 by 
 
 ## Fairness Analysis
 
-I compare the final model's held-out accuracy for Blue-side and Red-side players. Side is an observable grouping variable in this dataset, not a demographic or protected attribute. For each held-out game, I pair the two sides' accuracy and use a sign-flip permutation test with **10,000 permutations** and **α = 0.05**.
+I compare the final model's held-out accuracy for Blue-side and Red-side players. Side is an observable grouping variable in this dataset, not a demographic or protected attribute. For each held-out game, I pair Blue- and Red-side accuracy. The test statistic is the **absolute mean of the per-game Blue-minus-Red accuracy differences**. I use a sign-flip permutation test on those paired differences with **10,000 permutations** and **α = 0.05**.
 
-- **H₀:** Expected model accuracy is equal for Blue-side and Red-side players.
-- **H₁:** Expected model accuracy differs by side.
+- **H₀:** The mean paired accuracy difference between Blue- and Red-side players is zero.
+- **H₁:** The mean paired accuracy difference is not zero.
 
 | Group | Held-out accuracy |
 |:--|--:|
