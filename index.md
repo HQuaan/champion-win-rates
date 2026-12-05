@@ -111,7 +111,7 @@ I do not have enough evidence to identify a column as likely **NMAR (Not Missing
 
 The rate varies considerably across leagues. For example, **19.58%** of LPL games and **45.07%** of DCGI games are missing `goldat15`; several smaller leagues have 100% missingness in only a handful of games. The sample sizes matter when interpreting extreme rates.
 
-<iframe src="assets/gold-missingness-by-league.html" title="Gold-at-15 missingness rate by league" width="100%" height="400" frameborder="0"></iframe>
+<iframe src="assets/gold-missingness-by-league.html" title="Gold-at-15 missingness rate by league" width="100%" height="370" frameborder="0"></iframe>
 
 ### Permutation test: league
 
